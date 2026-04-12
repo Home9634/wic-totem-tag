@@ -1,0 +1,14 @@
+name: WICTotemTag
+version: '1.1'
+authors: ["home9634"]
+main: me.home4.heartseries.wictotemtag.WICTotemTag
+api-version: '1.21'
+commands:
+  ptag:
+    description: Main command for Parkour Tag
+    permission: ptag.admin
+    usage: /ptag start|stop|pause|resume
+permissions:
+  ptag.admin:
+    description: Allows access to all /ptag commands.
+    default: op
